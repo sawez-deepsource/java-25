@@ -5,4 +5,4 @@ name = "java"
 enabled = true
 
   [analyzers.meta]
-  java_version = "25"
+  runtime_version = 25
